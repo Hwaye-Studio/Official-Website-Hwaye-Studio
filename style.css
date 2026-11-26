@@ -718,7 +718,10 @@ h2 {
 .detail-about { margin: clamp(80px, 14vh, 145px) auto 0; }
 .detail-about h2 { margin: 0 0 26px; color: #f3c63e; font-family: "Dancing Script", cursive; font-size: clamp(36px, 4vw, 52px); font-weight: 700; letter-spacing: 0; }
 .detail-about p { max-width: 1000px; margin: 0 auto; color: #e8e5e2; font-size: clamp(14px, 1.2vw, 17px); line-height: 1.75; text-shadow: 0 2px 12px #000; }
-.detail-store-button { min-width: 285px; min-height: 54px; display: inline-flex; align-items: center; justify-content: center; margin-top: 38px; padding: 13px 30px; border: 2px solid #c9c5d0; border-radius: 999px; color: #fff; font-size: 15px; font-weight: 700; letter-spacing: .3px; text-decoration: none; transition: background .2s, color .2s, border-color .2s; }
+.detail-store-button { box-sizing: border-box; min-width: min(285px, 100%); max-width: 100%; min-height: 54px; display: inline-flex; align-items: center; justify-content: center; margin-top: 38px; padding: 13px 30px; border: 2px solid #c9c5d0; border-radius: 999px; color: #fff; font-size: 15px; font-weight: 700; letter-spacing: .3px; text-decoration: none; transition: background .2s, color .2s, border-color .2s; }
+.detail-store-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.detail-store-links[hidden] { display: none; }
+.detail-store-links .detail-store-button { max-width: 100%; }
 .detail-store-button:hover { border-color: #f3c63e; background: #f3c63e; color: #080808; }
 .detail-store-button[aria-disabled="true"] { opacity: .62; pointer-events: none; }
 .detail-load-error { position: absolute; z-index: 2; inset: 20px 0 auto; color: #fff; text-align: center; }
@@ -746,7 +749,7 @@ h2 {
   .detail-overview { min-height: max(660px, 82svh); padding: 118px 7% 40px; }
   .detail-about { margin-top: clamp(75px, 13vh, 110px); }
   .detail-about h2 { margin-bottom: 20px; }
-  .detail-store-button { margin-top: 30px; min-width: 245px; }
+  .detail-store-button { margin-top: 30px; min-width: min(245px, 100%); }
   .detail-trailer-section { padding: 16px 5% 22px; }
   .detail-trailer-section h2 { margin-bottom: 22px; }
   .detail-screenshots-section { padding: 22px 7% 52px; }

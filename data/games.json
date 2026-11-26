@@ -1,58 +1,109 @@
 ﻿{
-  "games": [
-    {
-      "id": "fracture",
-      "number": "01",
-      "detailSlug": "haluthefracture",
-      "status": "OUT NOW",
-      "title": "HALU:",
-      "subtitle": "THE FRACTURE",
-      "description": "An atmospheric, first-person psychological horror. Uncover a night that gradually fractures into blurred lines between reality and illusion.",
-      "buttonText": "DISCOVER THE GAME",
-      "steamUrl": "https://store.steampowered.com/app/3893210/Haze_of_Lucidity_Halu_The_Fracture/",
-      "sideLabel": "A NIGHT THAT FRACTURES",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3893210/472a4fae5d293b9f20283d3e0b1ccf432906487a/ss_472a4fae5d293b9f20283d3e0b1ccf432906487a.1920x1080.jpg?t=1787728871",
-      "trailerUrl": "",
-      "screenshots": ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3893210/472a4fae5d293b9f20283d3e0b1ccf432906487a/ss_472a4fae5d293b9f20283d3e0b1ccf432906487a.1920x1080.jpg?t=1787728871"],
-      "imagePosition": "center 45%",
-      "imageFilter": "grayscale(35%)"
-    },
-    {
-      "id": "fish",
-      "number": "02",
-      "detailSlug": "haluthefish",
-      "logo": "/assets/game/halu-the-fish-logo.png",
-      "status": "OUT NOW",
-      "title": "HALU:",
-      "subtitle": "THE FISH",
-      "description": "A quiet home. A strict routine. A story where the familiar begins to feel unsettling.",
-      "buttonText": "DISCOVER THE GAME",
-      "steamUrl": "https://store.steampowered.com/app/4236810/Haze_of_Lucidity_Halu_The_Fish/",
-      "sideLabel": "LOOK BENEATH THE SURFACE",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4236810/959ce3711b32de12efbfd6335e47dde784ca435b/ss_959ce3711b32de12efbfd6335e47dde784ca435b.1920x1080.jpg?t=1788507905",
-      "trailerUrl": "https://www.youtube.com/watch?v=pSlzIB0TOQ4",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4236810/959ce3711b32de12efbfd6335e47dde784ca435b/ss_959ce3711b32de12efbfd6335e47dde784ca435b.1920x1080.jpg?t=1788507905"
-      ],
-      "imagePosition": "center 52%",
-      "imageFilter": "grayscale(20%) brightness(.72)"
-    },
-    {
-      "id": "phoenix",
-      "number": "03",
-      "detailSlug": "haluthephoenix",
-      "status": "IN DEVELOPMENT",
-      "title": "HALU:",
-      "subtitle": "THE PHOENIX",
-      "description": "Step into the role of Annie, a nurse in an old hospital. One encounter with an elderly patient sets strange events in motion. Some truths refuse to stay buried.",
-      "buttonText": "DISCOVER THE GAME",
-      "steamUrl": "https://store.steampowered.com/app/5189060/Haze_of_Lucidity_Halu_The_Phoenix/",
-      "sideLabel": "COMING SOON",
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189060/16f3e50042f6d7df59799e96f054652ec3a298d7/ss_16f3e50042f6d7df59799e96f054652ec3a298d7.1920x1080.jpg?t=1795620725",
-      "trailerUrl": "",
-      "screenshots": ["https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189060/357e0c1f2f1377d87c12726e0aa6cf78ba9c56ee/ss_357e0c1f2f1377d87c12726e0aa6cf78ba9c56ee.1920x1080.jpg?t=1793590476"],
-      "imagePosition": "center 48%",
-      "imageFilter": "grayscale(55%) brightness(.72)"
-    }
-  ]
+    "games": [
+        {
+            "id": "fracture",
+            "number": "01",
+            "detailSlug": "haluthefracture",
+            "logo": "/assets/game/halu-the-fracture-logo.png",
+            "status": "OUT NOW",
+            "title": "HALU:",
+            "subtitle": "THE FRACTURE",
+            "description": "An atmospheric, first-person psychological horror. Uncover a night that gradually fractures into blurred lines between reality and illusion.",
+            "buttonText": "DISCOVER THE GAME",
+            "steamUrl": "https://store.steampowered.com/app/3893210/Haze_of_Lucidity_Halu_The_Fracture/",
+            "storeLinks": [
+                {
+                    "name": "Steam",
+                    "url": "https://store.steampowered.com/app/3893210/Haze_of_Lucidity_Halu_The_Fracture/"
+                },
+                {
+                    "name": "itch.io",
+                    "url": "https://hwayestudio.itch.io/halu-the-fracture"
+                }
+            ],
+            "sideLabel": "A NIGHT THAT FRACTURES",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3893210/472a4fae5d293b9f20283d3e0b1ccf432906487a/ss_472a4fae5d293b9f20283d3e0b1ccf432906487a.1920x1080.jpg?t=1787728871",
+            "trailerUrl": "https://www.youtube.com/watch?v=TKZylhVHMA0",
+            "screenshots": [
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3893210/bdf58ca077279c350ca2c3aeb446747724e57849/ss_bdf58ca077279c350ca2c3aeb446747724e57849.1920x1080.jpg?t=1787728871",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3893210/33aacae82d673ddcdbf310fefcd296023c3f8354/ss_33aacae82d673ddcdbf310fefcd296023c3f8354.1920x1080.jpg?t=1787728871",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3893210/472a4fae5d293b9f20283d3e0b1ccf432906487a/ss_472a4fae5d293b9f20283d3e0b1ccf432906487a.1920x1080.jpg?t=1787728871",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3893210/a4318f06a5b9c0ed6916e5f39b12b505fa499517/ss_a4318f06a5b9c0ed6916e5f39b12b505fa499517.1920x1080.jpg?t=1787728871",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3893210/9be0a015653502305c9296c6267be5b41f4db8f0/ss_9be0a015653502305c9296c6267be5b41f4db8f0.1920x1080.jpg?t=1787728871",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3893210/df19cd5279c360adffe6fc33864116003b3a370e/ss_df19cd5279c360adffe6fc33864116003b3a370e.1920x1080.jpg?t=1787728871"
+            ],
+            "imagePosition": "center 45%",
+            "imageFilter": "grayscale(35%)"
+        },
+        {
+            "id": "fish",
+            "number": "02",
+            "detailSlug": "haluthefish",
+            "logo": "/assets/game/halu-the-fish-logo.png",
+            "status": "OUT NOW",
+            "title": "HALU:",
+            "subtitle": "THE FISH",
+            "description": "A quiet home. A strict routine. A story where the familiar begins to feel unsettling.",
+            "buttonText": "DISCOVER THE GAME",
+            "steamUrl": "https://store.steampowered.com/app/4236810/Haze_of_Lucidity_Halu_The_Fish/",
+            "storeLinks": [
+                {
+                    "name": "Steam",
+                    "url": "https://store.steampowered.com/app/4236810/Haze_of_Lucidity_Halu_The_Fish/"
+                },
+                {
+                    "name": "itch.io",
+                    "url": "https://akhirhayat.itch.io/halu-the-fish"
+                }
+            ],
+            "sideLabel": "LOOK BENEATH THE SURFACE",
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4236810/959ce3711b32de12efbfd6335e47dde784ca435b/ss_959ce3711b32de12efbfd6335e47dde784ca435b.1920x1080.jpg?t=1788507905",
+            "trailerUrl": "https://www.youtube.com/watch?v=pSlzIB0TOQ4",
+            "screenshots": [
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4236810/90dcb74a6fa3a5e3284c6b7514e9764bc9dfbd25/ss_90dcb74a6fa3a5e3284c6b7514e9764bc9dfbd25.1920x1080.jpg?t=1795141578",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4236810/e623e9f1650fb6b134dfbf3e30d2ef9b52480917/ss_e623e9f1650fb6b134dfbf3e30d2ef9b52480917.1920x1080.jpg?t=1795141578",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4236810/c453079d72036a5ca3d26dc6ac8cdc0ff37a5149/ss_c453079d72036a5ca3d26dc6ac8cdc0ff37a5149.1920x1080.jpg?t=1795141578",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4236810/bf8799af8b6e53a3c61b5fdffb4b5e3572cf1f5a/ss_bf8799af8b6e53a3c61b5fdffb4b5e3572cf1f5a.1920x1080.jpg?t=1795141578",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4236810/490b23117746076d826a07d0437ad552d96a73bd/ss_490b23117746076d826a07d0437ad552d96a73bd.1920x1080.jpg?t=1795141578",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4236810/5af2b4d759ce6b8079aaad275588a72d4ca657e9/ss_5af2b4d759ce6b8079aaad275588a72d4ca657e9.1920x1080.jpg?t=1795141578"
+            ],
+            "imagePosition": "center 52%",
+            "imageFilter": "grayscale(20%) brightness(.72)"
+        },
+        {
+            "id": "phoenix",
+            "number": "03",
+            "detailSlug": "haluthephoenix",
+            "logo": "/assets/game/halu-the-phoenix-logo.png",
+            "status": "IN DEVELOPMENT",
+            "title": "HALU:",
+            "subtitle": "THE PHOENIX",
+            "description": "Step into the role of Annie, a nurse in an old hospital. One encounter with an elderly patient sets strange events in motion. Some truths refuse to stay buried.",
+            "buttonText": "DISCOVER THE GAME",
+            "steamUrl": "https://store.steampowered.com/app/5189060/Haze_of_Lucidity_Halu_The_Phoenix/",
+            "storeLinks": [
+                {
+                    "name": "Steam",
+                    "url": "https://store.steampowered.com/app/5189060/Haze_of_Lucidity_Halu_The_Phoenix/"
+                },
+                {
+                    "name": "itch.io",
+                    "url": "https://hwayestudio.itch.io/halu-the-phoenix"
+                }
+            ],
+            "sideLabel": "Demo Available!",
+            "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189060/16f3e50042f6d7df59799e96f054652ec3a298d7/ss_16f3e50042f6d7df59799e96f054652ec3a298d7.1920x1080.jpg?t=1795620725",
+            "trailerUrl": "",
+            "screenshots": [
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189060/fad11eaf772023f911a623b104066ee32641083b/ss_fad11eaf772023f911a623b104066ee32641083b.1920x1080.jpg?t=1795620725",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189060/c0109ec30e0edce96de4b1904849f95282dac602/ss_c0109ec30e0edce96de4b1904849f95282dac602.1920x1080.jpg?t=1795620725",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189060/16f3e50042f6d7df59799e96f054652ec3a298d7/ss_16f3e50042f6d7df59799e96f054652ec3a298d7.1920x1080.jpg?t=1795620725",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189060/443f4b6c8c660e5f7f3247dfce75eeedc0c9a0ec/ss_443f4b6c8c660e5f7f3247dfce75eeedc0c9a0ec.1920x1080.jpg?t=1795620725",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189060/8c5d50e2314ebdc5498ef09a2bb3ea07412f4890/ss_8c5d50e2314ebdc5498ef09a2bb3ea07412f4890.1920x1080.jpg?t=1795620725",
+                "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5189060/899d729a39bb7a6f8fd99b5a014657363cd0b64d/ss_899d729a39bb7a6f8fd99b5a014657363cd0b64d.1920x1080.jpg?t=1795620725"
+            ],
+            "imagePosition": "center 48%",
+            "imageFilter": "grayscale(55%) brightness(.72)"
+        }
+    ]
 }

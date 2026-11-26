@@ -54,13 +54,21 @@
         }
       }
 
-      const storeButton = detailView.querySelector('[data-game-store]');
-      if (game.steamUrl) {
-        storeButton.href = game.steamUrl;
-      } else {
-        storeButton.removeAttribute('href');
-        storeButton.setAttribute('aria-disabled', 'true');
-        storeButton.textContent = 'Coming soon';
+      const storeLinks = Array.isArray(game.storeLinks)
+        ? game.storeLinks.filter((store) => store && store.url)
+        : [];
+      const storeContainer = detailView.querySelector('[data-game-stores]');
+      if (storeContainer) {
+        storeContainer.replaceChildren(...storeLinks.map((store) => {
+          const button = document.createElement('a');
+          button.className = 'detail-store-button';
+          button.href = store.url;
+          button.target = '_blank';
+          button.rel = 'noopener noreferrer';
+          button.textContent = store.name || store.url;
+          return button;
+        }));
+        storeContainer.hidden = storeLinks.length === 0;
       }
 
       const screenshots = Array.isArray(game.screenshots) && game.screenshots.length
